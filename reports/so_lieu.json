@@ -1,0 +1,215 @@
+{
+  "ch1": {
+    "so_tin": 3469,
+    "so_truong_goc": 20,
+    "so_cot": 25,
+    "so_khoi": 78,
+    "theo_nguon": {
+      "topcv": 1323,
+      "linkedin": 625,
+      "vietnamworks": 591,
+      "itviec": 555,
+      "topdev": 375
+    },
+    "mo_ta": [
+      {
+        "cột": "site",
+        "kiểu": "str",
+        "ý nghĩa": "Trang đăng tin",
+        "ví dụ": "itviec",
+        "thiếu (%)": 0.0
+      },
+      {
+        "cột": "job_url",
+        "kiểu": "str",
+        "ý nghĩa": "Đường dẫn tới tin",
+        "ví dụ": "https://itviec.com/it-jobs/mid-senior-automation-q",
+        "thiếu (%)": 0.0
+      },
+      {
+        "cột": "title",
+        "kiểu": "str",
+        "ý nghĩa": "Tên tin gốc",
+        "ví dụ": "Mid/Senior Automation Test (Tester, Automation QA)",
+        "thiếu (%)": 0.0
+      },
+      {
+        "cột": "company",
+        "kiểu": "str",
+        "ý nghĩa": "Tên công ty",
+        "ví dụ": "Saafehouse",
+        "thiếu (%)": 18.0
+      },
+      {
+        "cột": "location",
+        "kiểu": "str",
+        "ý nghĩa": "Địa điểm ghi trong tin",
+        "ví dụ": "Da Nang",
+        "thiếu (%)": 8.4
+      },
+      {
+        "cột": "work_model",
+        "kiểu": "str",
+        "ý nghĩa": "Hình thức làm việc do trang ghi",
+        "ví dụ": "Hybrid",
+        "thiếu (%)": 84.0
+      },
+      {
+        "cột": "role_type",
+        "kiểu": "str",
+        "ý nghĩa": "Loại vị trí do trang ghi",
+        "ví dụ": "Automation Tester",
+        "thiếu (%)": 84.0
+      },
+      {
+        "cột": "salary",
+        "kiểu": "str",
+        "ý nghĩa": "Lương dạng chuỗi, chưa xử lý",
+        "ví dụ": "Sign in to view salary",
+        "thiếu (%)": 26.1
+      },
+      {
+        "cột": "posted_at",
+        "kiểu": "str",
+        "ý nghĩa": "Thời điểm đăng dạng tương đối",
+        "ví dụ": "49 minutes ago",
+        "thiếu (%)": 26.1
+      },
+      {
+        "cột": "skills",
+        "kiểu": "object",
+        "ý nghĩa": "Kỹ năng do trang gắn thẻ",
+        "ví dụ": "['Automation Test', 'Integration test', 'Cypress',",
+        "thiếu (%)": 56.2
+      },
+      {
+        "cột": "description",
+        "kiểu": "str",
+        "ý nghĩa": "Nội dung mô tả công việc",
+        "ví dụ": "## Company  Saafehouse is a fintech company that b",
+        "thiếu (%)": 0.0
+      },
+      {
+        "cột": "date_posted",
+        "kiểu": "object",
+        "ý nghĩa": "Ngày đăng, có hai định dạng",
+        "ví dụ": "2026-10-03",
+        "thiếu (%)": 47.9
+      },
+      {
+        "cột": "employment_type",
+        "kiểu": "object",
+        "ý nghĩa": "Loại hợp đồng",
+        "ví dụ": "FULL_TIME",
+        "thiếu (%)": 66.4
+      },
+      {
+        "cột": "experience_months",
+        "kiểu": "float64",
+        "ý nghĩa": "Kinh nghiệm tính bằng tháng",
+        "ví dụ": "37.0",
+        "thiếu (%)": 85.7
+      },
+      {
+        "cột": "is_tech",
+        "kiểu": "str",
+        "ý nghĩa": "Có phải việc công nghệ hay không",
+        "ví dụ": "tech",
+        "thiếu (%)": 0.0
+      },
+      {
+        "cột": "tech_confidence",
+        "kiểu": "float64",
+        "ý nghĩa": "Độ tin cậy của nhãn is_tech, từ 0 đến 1",
+        "ví dụ": "1.0",
+        "thiếu (%)": 0.0
+      },
+      {
+        "cột": "experience_level",
+        "kiểu": "str",
+        "ý nghĩa": "Kinh nghiệm hoặc cấp bậc dạng chữ",
+        "ví dụ": "Trên 5 năm",
+        "thiếu (%)": 43.7
+      },
+      {
+        "cột": "industries",
+        "kiểu": "object",
+        "ý nghĩa": "Ngành nghề của tin",
+        "ví dụ": "['Phần Mềm CNTT/Dịch vụ Phần mềm']",
+        "thiếu (%)": 83.0
+      },
+      {
+        "cột": "title_cleaned",
+        "kiểu": "str",
+        "ý nghĩa": "Tên vị trí đã chuẩn hóa",
+        "ví dụ": "Automation QA Engineer",
+        "thiếu (%)": 0.0
+      },
+      {
+        "cột": "tech_stack",
+        "kiểu": "object",
+        "ý nghĩa": "Danh sách công nghệ trong tin",
+        "ví dụ": "['Playwright', 'Cypress', 'Git', 'GitHub', 'AWS']",
+        "thiếu (%)": 0.0
+      },
+      {
+        "cột": "keywords",
+        "kiểu": "object",
+        "ý nghĩa": "Danh sách từ khóa",
+        "ví dụ": "['CI/CD', 'E2E Testing', 'Test Automation', 'API T",
+        "thiếu (%)": 0.0
+      },
+      {
+        "cột": "title_category",
+        "kiểu": "str",
+        "ý nghĩa": "Nhóm nghề",
+        "ví dụ": "QA / Testing",
+        "thiếu (%)": 0.0
+      },
+      {
+        "cột": "seniority_category",
+        "kiểu": "str",
+        "ý nghĩa": "Cấp bậc",
+        "ví dụ": "Senior",
+        "thiếu (%)": 0.0
+      },
+      {
+        "cột": "location_category",
+        "kiểu": "str",
+        "ý nghĩa": "Nhóm địa điểm",
+        "ví dụ": "Da Nang",
+        "thiếu (%)": 0.0
+      },
+      {
+        "cột": "work_model_category",
+        "kiểu": "str",
+        "ý nghĩa": "Nhóm hình thức làm việc",
+        "ví dụ": "Hybrid",
+        "thiếu (%)": 0.0
+      }
+    ]
+  },
+  "ch2": {
+    "trang_thai": {
+      "Thỏa thuận": 1090,
+      "Trống": 906,
+      "Đăng nhập để xem": 649,
+      "Có khoảng lương": 608,
+      "Một cận": 132,
+      "USD": 82,
+      "Lỗi nhập": 2
+    },
+    "co_so": 824,
+    "ti_le_khong_so": 0.7624675699048717,
+    "co_salary_mid": 608,
+    "so_cot": 32,
+    "exp_tu_chu": 1323,
+    "exp_tu_thang": 497,
+    "co_ngay": 1809,
+    "bin_luong": {
+      "Thấp (đến 15)": 209,
+      "Trung bình (15 đến 30)": 277,
+      "Cao (trên 30)": 122
+    }
+  }
+}
