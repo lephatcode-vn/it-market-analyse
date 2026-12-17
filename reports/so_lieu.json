@@ -211,5 +211,326 @@
       "Trung bình (15 đến 30)": 277,
       "Cao (trên 30)": 122
     }
+  },
+  "ch3": {
+    "thong_ke": {
+      "trước": {
+        "số tin": 608.0,
+        "mean": 22.91672149122807,
+        "median": 20.0,
+        "std": 20.470753012542605,
+        "min": 0.75,
+        "max": 400.0,
+        "skew": 11.13216412118091,
+        "kurtosis": 193.04781427845253,
+        "CV (%)": 89.32670853628989
+      },
+      "sau": {
+        "số tin": 537.0,
+        "mean": 20.449720670391063,
+        "median": 19.0,
+        "std": 10.385099603042477,
+        "min": 0.75,
+        "max": 51.0,
+        "skew": 0.7304300170989838,
+        "kurtosis": 0.33027652237672706,
+        "CV (%)": 50.78357680493384
+      }
+    },
+    "theo_cap_bac": {
+      "Intern": {
+        "count": 34,
+        "mean": 5.14,
+        "median": 4.0
+      },
+      "Fresher / Entry-level": {
+        "count": 67,
+        "mean": 12.55,
+        "median": 11.5
+      },
+      "Junior": {
+        "count": 162,
+        "mean": 16.34,
+        "median": 14.82
+      },
+      "Mid-level": {
+        "count": 173,
+        "mean": 24.24,
+        "median": 22.5
+      },
+      "Senior": {
+        "count": 25,
+        "mean": 39.26,
+        "median": 35.0
+      },
+      "Lead / Principal": {
+        "count": 111,
+        "mean": 29.92,
+        "median": 29.0
+      },
+      "Manager": {
+        "count": 32,
+        "mean": 50.17,
+        "median": 36.25
+      },
+      "Director / Executive": {
+        "count": 3,
+        "mean": 44.5,
+        "median": 55.0
+      },
+      "Unknown": {
+        "count": 1,
+        "mean": 35.0,
+        "median": 35.0
+      }
+    }
+  },
+  "ch4": {
+    "nguong": {
+      "Q1": 13.5,
+      "Q3": 29.0,
+      "IQR": 15.5,
+      "nguong_duoi": -9.75,
+      "nguong_tren": 52.25
+    },
+    "so_bo": 17,
+    "con_lai": 591,
+    "thieu_exp": 54,
+    "so_tin": 537,
+    "nguon": [
+      "topcv"
+    ],
+    "tin_bo": [
+      {
+        "site": "topcv",
+        "title": "Trưởng Phòng Hỗ Trợ Kỹ Thuật [Toàn Quốc] - Thu Nhập Cạnh Tranh, Làm Remote",
+        "salary": "300 - 500 triệu",
+        "salary_mid": 400.0
+      },
+      {
+        "site": "topcv",
+        "title": "Security Architect - HCMC/Hanoi",
+        "salary": "130 - 180 triệu",
+        "salary_mid": 155.0
+      },
+      {
+        "site": "vietnamworks",
+        "title": "AI Engineer (Hands-On)",
+        "salary": "90tr-170tr ₫/tháng",
+        "salary_mid": 130.0
+      },
+      {
+        "site": "topcv",
+        "title": "Kỹ Sư Thiết Kế Hệ Thống",
+        "salary": "60 - 70 triệu",
+        "salary_mid": 65.0
+      },
+      {
+        "site": "topcv",
+        "title": "Technical Leader (Java)",
+        "salary": "50 - 70 triệu",
+        "salary_mid": 60.0
+      },
+      {
+        "site": "topcv",
+        "title": "Tech Lead Java",
+        "salary": "50 - 70 triệu",
+        "salary_mid": 60.0
+      },
+      {
+        "site": "vietnamworks",
+        "title": "Trưởng/ Phó Phòng Công Nghệ Dữ Liệu",
+        "salary": "35tr-80tr ₫/tháng",
+        "salary_mid": 57.5
+      },
+      {
+        "site": "vietnamworks",
+        "title": "Trưởng Nhóm Nghiên Cứu AI",
+        "salary": "35tr-80tr ₫/tháng",
+        "salary_mid": 57.5
+      },
+      {
+        "site": "topcv",
+        "title": "Giám Đốc Công Nghệ Thông Tin (CTO)",
+        "salary": "50 - 60 triệu",
+        "salary_mid": 55.0
+      },
+      {
+        "site": "vietnamworks",
+        "title": "IP Network Engineer (Huawei Viet Nam)",
+        "salary": "30tr-80tr ₫/tháng",
+        "salary_mid": 55.0
+      },
+      {
+        "site": "topcv",
+        "title": "Trưởng Phòng Giải Pháp AI",
+        "salary": "45 - 65 triệu",
+        "salary_mid": 55.0
+      },
+      {
+        "site": "vietnamworks",
+        "title": "Giám Đốc Dự Án ERP & Phần Mềm Quản Trị Sản Xuất (MES/ SCADA)",
+        "salary": "40tr-70tr ₫/tháng",
+        "salary_mid": 55.0
+      },
+      {
+        "site": "topcv",
+        "title": "Chuyên Gia Kiểm Thử An Ninh Thông Tin",
+        "salary": "40 - 70 triệu",
+        "salary_mid": 55.0
+      },
+      {
+        "site": "topcv",
+        "title": "Chuyên Gia Kỹ Sư Phần Mềm (AI/Blockchain)",
+        "salary": "45 - 60 triệu",
+        "salary_mid": 52.5
+      },
+      {
+        "site": "topcv",
+        "title": "SAP LOGISTICS Consultant",
+        "salary": "45 - 60 triệu",
+        "salary_mid": 52.5
+      },
+      {
+        "site": "topcv",
+        "title": "SAP FICO Consultant",
+        "salary": "45 - 60 triệu",
+        "salary_mid": 52.5
+      },
+      {
+        "site": "vietnamworks",
+        "title": "Chuyên Gia Kỹ Sư Phần Mềm",
+        "salary": "45tr-60tr ₫/tháng",
+        "salary_mid": 52.5
+      }
+    ],
+    "tb_kinh_nghiem": {
+      "0": 10.393119266055045,
+      "1": 16.06083916083916,
+      "2": 21.6516,
+      "3": 27.88425925925926,
+      "4": 32.4,
+      "5": 37.0625
+    },
+    "dia_diem": {
+      "Ha Noi": {
+        "count": 344,
+        "mean": 22.023401162790698
+      },
+      "Ho Chi Minh": {
+        "count": 104,
+        "mean": 18.786538461538463
+      },
+      "Other": {
+        "count": 82,
+        "mean": 16.58109756097561
+      },
+      "Da Nang": {
+        "count": 7,
+        "mean": 13.142857142857142
+      }
+    },
+    "nghe": {
+      "DevOps / SRE / Cloud": {
+        "count": 29,
+        "mean": 27.129310344827587
+      },
+      "Backend": {
+        "count": 33,
+        "mean": 26.651515151515152
+      },
+      "Security / Cyber": {
+        "count": 16,
+        "mean": 26.109375
+      },
+      "Fullstack": {
+        "count": 34,
+        "mean": 23.720588235294116
+      },
+      "Frontend": {
+        "count": 7,
+        "mean": 22.928571428571427
+      },
+      "Mobile": {
+        "count": 10,
+        "mean": 21.85
+      },
+      "Product / BA / Agile": {
+        "count": 49,
+        "mean": 21.5
+      },
+      "Data / AI / ML": {
+        "count": 73,
+        "mean": 20.677397260273974
+      },
+      "QA / Testing": {
+        "count": 56,
+        "mean": 18.933035714285715
+      },
+      "Other": {
+        "count": 66,
+        "mean": 18.29848484848485
+      },
+      "Infrastructure / IT Support": {
+        "count": 116,
+        "mean": 18.158620689655173
+      },
+      "Game Development": {
+        "count": 44,
+        "mean": 16.522727272727273
+      },
+      "UI/UX Design": {
+        "count": 4,
+        "mean": 11.925
+      }
+    },
+    "cap_bac": {
+      "Intern": {
+        "count": 34,
+        "mean": 5.138235294117647,
+        "median": 4.0
+      },
+      "Fresher / Entry-level": {
+        "count": 65,
+        "mean": 12.340769230769231,
+        "median": 11.5
+      },
+      "Junior": {
+        "count": 156,
+        "mean": 16.32275641025641,
+        "median": 14.5
+      },
+      "Mid-level": {
+        "count": 138,
+        "mean": 23.440217391304348,
+        "median": 22.5
+      },
+      "Senior": {
+        "count": 15,
+        "mean": 31.2,
+        "median": 30.5
+      },
+      "Lead / Principal": {
+        "count": 105,
+        "mean": 28.65714285714286,
+        "median": 27.5
+      },
+      "Manager": {
+        "count": 23,
+        "mean": 31.436956521739127,
+        "median": 30.0
+      },
+      "Director / Executive": {
+        "count": 1,
+        "mean": 23.5,
+        "median": 23.5
+      }
+    },
+    "hinh_thuc": {
+      "On-site": 94.04096834264432,
+      "Hybrid": 4.4692737430167595,
+      "Unknown": 1.1173184357541899,
+      "Remote": 0.37243947858473
+    }
   }
 }
