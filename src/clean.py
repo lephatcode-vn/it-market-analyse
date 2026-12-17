@@ -105,6 +105,17 @@ def nguong_iqr(s):
     return {"Q1": q1, "Q3": q3, "IQR": iqr, "nguong_duoi": q1 - 1.5 * iqr, "nguong_tren": q3 + 1.5 * iqr}
 
 
+def bo_ngoai_le(df):
+    co_luong = df[df["salary_mid"].notna()]
+    return co_luong[co_luong["salary_mid"] <= nguong_iqr(co_luong["salary_mid"])["nguong_tren"]]
+
+
+def bo_mo_hinh(df):
+    """Bộ tin cuối cùng: có lương, không phải ngoại lệ, có số năm kinh nghiệm."""
+    d = bo_ngoai_le(df)
+    return d[d["exp_years"].notna()].reset_index(drop=True)
+
+
 def _test():
     assert parse_salary("15 - 25 triệu") == (15, 25)
     assert parse_salary("20tr-50tr ₫/tháng") == (20, 50)
