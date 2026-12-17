@@ -1,3 +1,4 @@
+from decimal import ROUND_HALF_UP, Decimal
 from pathlib import Path
 
 import matplotlib.pyplot as plt
@@ -57,7 +58,9 @@ def save_fig(name, fig=None):
 
 def so(x, le=0):
     """Viết số kiểu Việt Nam: 3469 -> 3.469, 0.545 -> 0,545."""
-    return f"{x:,.{le}f}".replace(",", "_").replace(".", ",").replace("_", ".")
+    # format mặc định làm tròn 27,25 thành 27,2
+    x = Decimal(str(round(float(x), 9))).quantize(Decimal(1).scaleb(-le), ROUND_HALF_UP)
+    return f"{x:,}".replace(",", "_").replace(".", ",").replace("_", ".")
 
 
 def bar_ngang(series, title, xlabel, le=0, colors=XANH, figsize=None, ax=None, ngang=0.62):
