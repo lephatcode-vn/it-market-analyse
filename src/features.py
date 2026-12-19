@@ -5,7 +5,7 @@ from scipy import stats
 
 from src.load import ROOT
 
-MO_HINH_JSON = ROOT / "app" / "mo_hinh.json"
+MO_HINH_JSON = ROOT / "reports" / "mo_hinh.json"
 
 DICH = "salary_mid"
 BIEN_SO = ["exp_years", "n_tech", "n_keywords", "tech_confidence"]

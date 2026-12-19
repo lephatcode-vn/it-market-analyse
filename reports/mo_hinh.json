@@ -1,0 +1,97 @@
+{
+  "he_so_chan": 11.25847709916331,
+  "he_so_kinh_nghiem": 4.842746165486875,
+  "he_so_nhom": {
+    "seniority_category": {
+      "Director / Executive": 0.6726160668499849,
+      "Fresher / Entry-level": 0.5778920935454563,
+      "Intern": -4.844381306894486,
+      "Junior": 0.0,
+      "Lead / Principal": 1.883124595323064,
+      "Manager": 1.9570857854285495,
+      "Mid-level": 0.41427365536316096,
+      "Senior": -0.4976515214062136
+    },
+    "title_category": {
+      "Backend": 1.2562445768216481,
+      "Data / AI / ML": 1.7388815892888532,
+      "DevOps / SRE / Cloud": 1.3910558152066366,
+      "Frontend": 0.40235471421002855,
+      "Fullstack": 0.1352367793749992,
+      "Game Development": -0.5087651631869858,
+      "Infrastructure / IT Support": 0.0,
+      "Mobile": -1.1304524407507983,
+      "Other": 1.1635349724712003,
+      "Product / BA / Agile": 1.3113274271710043,
+      "QA / Testing": -1.3677891633283927,
+      "Security / Cyber": 3.159570237394282,
+      "UI/UX Design": 0.5635671143946348
+    },
+    "location_category": {
+      "Da Nang": -1.7845072363786882,
+      "Ha Noi": 0.0,
+      "Ho Chi Minh": -0.528285742979997,
+      "Other": -1.1837638833099067
+    }
+  },
+  "so_tin": {
+    "seniority_category": {
+      "Junior": 156,
+      "Mid-level": 138,
+      "Lead / Principal": 105,
+      "Fresher / Entry-level": 65,
+      "Intern": 34,
+      "Manager": 23,
+      "Senior": 15,
+      "Director / Executive": 1
+    },
+    "title_category": {
+      "Infrastructure / IT Support": 116,
+      "Data / AI / ML": 73,
+      "Other": 66,
+      "QA / Testing": 56,
+      "Product / BA / Agile": 49,
+      "Game Development": 44,
+      "Fullstack": 34,
+      "Backend": 33,
+      "DevOps / SRE / Cloud": 29,
+      "Security / Cyber": 16,
+      "Mobile": 10,
+      "Frontend": 7,
+      "UI/UX Design": 4
+    },
+    "location_category": {
+      "Ha Noi": 344,
+      "Ho Chi Minh": 104,
+      "Other": 82,
+      "Da Nang": 7
+    }
+  },
+  "dai_80": {
+    "0": [
+      2.9000000000000004,
+      17.5
+    ],
+    "1": [
+      11.05,
+      23.299999999999997
+    ],
+    "2": [
+      12.5,
+      32.38
+    ],
+    "3": [
+      20.0,
+      37.5
+    ],
+    "4": [
+      27.25,
+      40.25
+    ],
+    "5": [
+      27.5,
+      50.0
+    ]
+  },
+  "mae": 5.117331439128039
+}
