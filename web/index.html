@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mức lương IT bao nhiêu là hợp lý?</title>
+<meta name="description" content="Đi qua 7 bước phân tích 3.469 tin tuyển dụng IT để tìm mức lương hợp lý theo kinh nghiệm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=13">
+</head>
+<body>
+<header class="thanh_tren">
+  <a class="ten_du_an" href="index.html">Lương IT hợp lý</a>
+  <nav class="tab" aria-label="Trang">
+    <a href="index.html" aria-current="page">Quy trình 7 chương</a>
+    <a href="dashboard.html">Dashboard</a>
+  </nav>
+</header>
+
+<div class="bo_cuc">
+<nav class="ray" aria-label="Các chương">
+  <ol id="muc_luc"></ol>
+</nav>
+
+<main>
+<section class="mo_dau">
+  <div>
+    <h1>Mức lương IT bao nhiêu là hợp lý?</h1>
+    <p class="dan">Dự đoán lương từ tin tuyển dụng bằng hồi quy tuyến tính, qua 7 chương. Rê chuột lên hình để xem số.</p>
+  </div>
+  <a class="dap_an" href="#c8">
+    <span>Câu trả lời ngắn</span>
+    <b><span data-so="ch6.b0" data-le="1"></span> + <span data-so="ch6.b1" data-le="1"></span> × số năm</b>
+    <span>triệu VND / tháng</span>
+  </a>
+</section>
+
+<section class="chuong" id="c1" data-ten="Nhập dữ liệu">
+  <header class="dau"><p class="so_chuong">Chương 1. Nhập dữ liệu</p><h2>Dữ liệu là tin tuyển dụng IT từ <span id="so_trang"></span> trang</h2></header>
+  <div class="bento">
+    <div class="khoi k4 chinh xanh">
+      <p class="lon"><span data-so="ch1.so_tin"></span></p>
+      <p>tin tuyển dụng, mỗi tin có <b><span data-so="ch1.so_cot"></span> cột</b> sau khi tách các trường lồng nhau</p>
+    </div>
+    <figure class="khoi k8"><h3>TopCV đóng góp nhiều tin nhất</h3><div class="anh" id="h02" data-alt="Số tin theo nguồn"></div></figure>
+    <div class="khoi k12">
+      <h3>Đủ <span data-so="ch1.so_cot"></span> cột của mỗi tin</h3>
+      <p class="mo"><span id="so_dung"></span> cột tô xanh được dùng để tạo lương, kinh nghiệm, cấp bậc, nhóm nghề và địa điểm cho mô hình. Số % là phần bị thiếu.</p>
+      <ul class="ds_cot" id="ds_cot"></ul>
+    </div>
+  </div>
+</section>
+
+<section class="chuong" id="c2" data-ten="Làm sạch">
+  <header class="dau"><p class="so_chuong">Chương 2. Làm sạch và chuẩn hóa</p><h2>Phần lớn tin không ghi lương bằng con số</h2></header>
+  <div class="bento">
+    <div class="khoi k4 chinh xanh">
+      <p class="lon"><span data-so="ch2.ti_le_khong_so" data-pt data-le="1"></span>%</p>
+      <div class="ti_le" id="tl_luong" aria-hidden="true"><i></i></div>
+      <p>tin không có con số lương nào. Bỏ thêm tin USD, tin chỉ có một cận và lỗi nhập thì còn <b><span data-so="ch2.co_salary_mid"></span> tin</b></p>
+    </div>
+    <figure class="khoi k8"><h3>Số tin rơi dần theo từng lý do</h3><div class="anh" id="h04" data-alt="Số tin bị loại theo trạng thái lương"></div></figure>
+
+    <div class="khoi k6">
+      <h3>Lương: từ chữ thành số</h3>
+      <table class="truoc_sau" id="bang_luong"></table>
+      <div class="thu">
+        <label for="o_luong">Gõ thử</label>
+        <input id="o_luong" placeholder="12 - 18 triệu" autocomplete="off" spellcheck="false">
+        <p id="kq_luong" aria-live="polite"></p>
+      </div>
+    </div>
+    <div class="khoi k6">
+      <h3>Kinh nghiệm: từ chữ thành số năm</h3>
+      <table class="truoc_sau" id="bang_kn"></table>
+      <p class="mo"><span data-so="ch2.exp_tu_chu"></span> tin đọc từ chữ, <span data-so="ch2.exp_tu_thang"></span> tin đổi từ số tháng.</p>
+    </div>
+
+    <figure class="khoi k8"><h3>Chuẩn hóa: đổi thang đo, giữ nguyên hình dạng</h3><div class="anh" id="h05c" data-alt="Lương trước và sau khi chuẩn hóa"></div></figure>
+    <figure class="khoi k4"><h3>Chia ba nhóm lương</h3><div class="anh" id="h05" data-alt="Số tin theo ba nhóm lương"></div></figure>
+  </div>
+</section>
+
+<section class="chuong" id="c3" data-ten="Tổng quan">
+  <header class="dau"><p class="so_chuong">Chương 3. Tổng quan dữ liệu</p><h2>Kinh nghiệm càng nhiều, lương càng cao</h2></header>
+  <div class="bento">
+    <div class="khoi k12 chinh xanh dai_so">
+      <div><p class="lon"><span data-so="ch3.thong_ke.sau.median" data-le="1"></span></p><p>triệu, lương trung vị</p></div>
+      <div><p class="lon"><span data-so="ch3.thong_ke.sau.mean" data-le="1"></span></p><p>triệu, lương trung bình</p></div>
+      <div><p class="lon"><span data-so="ch3.thong_ke.sau.std" data-le="1"></span></p><p>triệu, độ lệch chuẩn</p></div>
+      <div><p class="lon"><span data-so="ch5.pearson.exp_years.r" data-le="2"></span></p><p>tương quan lương và kinh nghiệm</p></div>
+    </div>
+    <figure class="khoi k7"><h3>Tiến triển: lương theo số năm</h3><div class="anh" id="h09" data-alt="Lương theo số năm kinh nghiệm"></div></figure>
+    <figure class="khoi k5"><h3>Tương quan giữa các biến số</h3><div class="anh" id="h13" data-alt="Ma trận tương quan"></div></figure>
+    <figure class="khoi k8"><h3>So sánh: lương theo cấp bậc</h3><div class="anh" id="h10" data-alt="Lương theo cấp bậc"></div></figure>
+    <figure class="khoi k4"><h3>Vùng: lương theo địa điểm</h3><div class="anh" id="h11" data-alt="Lương theo địa điểm"></div></figure>
+    <figure class="khoi k8"><h3>Nhóm nghề: ba nhóm trả cao nhất</h3><div class="anh" id="h12" data-alt="Lương trung bình theo nhóm nghề"></div></figure>
+    <div class="khoi k4 chu_gian">
+      <h3>Rút ra</h3>
+      <dl class="rut_ra" id="nhan_xet"></dl>
+    </div>
+  </div>
+</section>
+
+<section class="chuong" id="c4" data-ten="Ngoại lệ">
+  <header class="dau"><p class="so_chuong">Chương 4. Lệch dữ liệu và ngoại lệ</p><h2>Vài tin lương quá cao kéo lệch cả biểu đồ</h2></header>
+  <div class="bento">
+    <div class="khoi k4 chinh xanh">
+      <p class="lon"><span data-so="ch3.thong_ke.trước.max" data-le="0"></span> <small>triệu</small></p>
+      <p>là tin cao nhất, trong khi một nửa số tin chỉ từ <b><span data-so="ch3.thong_ke.trước.median" data-le="0"></span> triệu</b> trở xuống</p>
+    </div>
+    <figure class="khoi k8"><h3>Trước khi lọc: số đông bị ép về bên trái</h3><div class="anh" id="h06t" data-alt="Histogram lương trước khi lọc"></div></figure>
+    <figure class="khoi k8"><h3>Lọc bằng IQR: điểm cam là ngoại lệ</h3><div class="anh" id="h07" data-alt="Box plot lương và ngưỡng IQR"></div></figure>
+    <div class="khoi k4 chinh">
+      <p class="lon"><span data-so="ch4.nguong.nguong_tren" data-le="2"></span></p>
+      <p>triệu là ngưỡng trên:<br><b>Q3 + 1,5 × IQR = <span data-so="ch4.nguong.Q3" data-le="1"></span> + 1,5 × <span data-so="ch4.nguong.IQR" data-le="1"></span></b></p>
+      <p>Bỏ <b><span data-so="ch4.so_bo"></span> tin</b> vượt ngưỡng</p>
+    </div>
+    <figure class="khoi k4"><h3>Histogram sau khi lọc</h3><div class="anh" id="h06s" data-alt="Histogram lương sau khi lọc"></div></figure>
+    <figure class="khoi k4"><h3>Box plot sau khi lọc</h3><div class="anh" id="h07b" data-alt="Box plot lương sau khi lọc"></div></figure>
+    <div class="khoi k4 truoc_sau_so">
+      <h3>Độ lệch (skew)</h3>
+      <p><span class="cu"><span data-so="ch3.thong_ke.trước.skew" data-le="2"></span></span><span class="moi"><span data-so="ch3.thong_ke.sau.skew" data-le="2"></span></span></p>
+      <p class="mo">trước và sau khi lọc. Càng gần 0, phân bố càng cân.</p>
+    </div>
+    <figure class="khoi k8"><h3>Số tin còn lại qua từng bước</h3><div class="anh" id="h14" data-alt="Số tin còn lại qua từng bước"></div></figure>
+    <div class="khoi k4 chinh">
+      <p class="lon"><span data-so="ch4.so_tin"></span></p>
+      <div class="ti_le" id="tl_tin" aria-hidden="true"><i></i></div>
+      <p>tin đi vào mô hình, từ <span data-so="ch1.so_tin"></span> tin ban đầu</p>
+    </div>
+  </div>
+</section>
+
+<section class="chuong" id="c5" data-ten="Chọn biến">
+  <header class="dau"><p class="so_chuong">Chương 5. Chọn biến</p><h2>Bốn biến được giữ lại</h2></header>
+  <div class="bento">
+    <figure class="khoi k6"><h3>Biến số, dùng Pearson: giữ khi |r| ≥ 0,5 và p &lt; 0,05</h3><div class="anh" id="h15b" data-alt="Hệ số Pearson của bốn biến số"></div><p class="mo">Xanh: giữ, xám: bỏ. Ba biến dưới có p nhỏ nhưng r quá yếu.</p></figure>
+    <figure class="khoi k6"><h3>Biến chữ, dùng ANOVA: giữ khi p &lt; 0,05</h3><div class="anh" id="h16" data-alt="Giá trị F của ANOVA"></div><p class="mo">Bỏ <code>work_model</code> vì <span data-so="ch4.hinh_thuc.On-site" data-le="0"></span>% tin là On-site, bỏ <code>is_tech</code> vì trùng ý với nhóm nghề.</p></figure>
+    <div class="khoi k12 chinh xanh chot">
+      <ul class="bien">
+        <li><b>Kinh nghiệm</b><code>exp_years</code></li>
+        <li><b>Cấp bậc</b><code>seniority_category</code></li>
+        <li><b>Nhóm nghề</b><code>title_category</code></li>
+        <li><b>Địa điểm</b><code>location_category</code></li>
+      </ul>
+      <p>Đổi ba biến chữ thành cột 0 / 1 (dummy), mô hình có <b><span data-so="ch6.so_cot"></span> cột</b> đầu vào.</p>
+    </div>
+  </div>
+</section>
+
+<section class="chuong" id="c6" data-ten="Xây mô hình">
+  <header class="dau"><p class="so_chuong">Chương 6. Xây dựng mô hình</p><h2>Mỗi năm kinh nghiệm cộng thêm khoảng <span data-so="ch6.b1" data-le="1"></span> triệu</h2></header>
+  <div class="bento">
+    <div class="khoi k5 chinh xanh">
+      <p class="nhan_o">Đơn biến</p>
+      <p class="cong_thuc"><span data-so="ch6.b0" data-le="2"></span> + <span data-so="ch6.b1" data-le="2"></span> × năm</p>
+      <p>Mới ra trường khoảng <b><span data-so="ch6.b0" data-le="1"></span> triệu</b>, rồi tăng đều theo số năm</p>
+    </div>
+    <figure class="khoi k7"><h3>Đơn biến: một đường thẳng qua <span data-so="ch4.so_tin"></span> tin</h3><div class="anh" id="h17" data-alt="Hồi quy đơn biến"></div></figure>
+    <figure class="khoi k7"><h3>Đa biến: 10 hệ số lớn nhất trong <span data-so="ch6.so_cot"></span> cột</h3><div class="anh" id="h19" data-alt="Hệ số của mô hình đa biến"></div></figure>
+    <figure class="khoi k5"><h3>Đa thức: ba đường gần như trùng nhau</h3><div class="anh" id="h21" data-alt="Đa thức bậc 1, 2, 3"></div></figure>
+    <div class="khoi k5 chu_gian">
+      <h3>Pipeline bậc 2</h3>
+      <ol class="ong">
+        <li><code>StandardScaler</code><span>chuẩn hóa</span></li>
+        <li><code>PolynomialFeatures</code><span><span data-so="ch6.so_cot"></span> thành <b><span data-so="ch6.so_cot_bac2"></span> cột</b></span></li>
+        <li><code>LinearRegression</code><span>học hệ số</span></li>
+      </ol>
+    </div>
+    <figure class="khoi k7"><h3>Đánh giá sơ bộ trên chính dữ liệu đã học</h3><div class="anh" id="h26" data-alt="R² và MSE của các mô hình trên dữ liệu đã học"></div></figure>
+  </div>
+</section>
+
+<section class="chuong" id="c7" data-ten="Đánh giá">
+  <header class="dau"><p class="so_chuong">Chương 7. Đánh giá mô hình</p><h2>Mô hình điểm cao nhất hóa ra chỉ học thuộc</h2></header>
+  <div class="bento">
+    <div class="khoi k4 chinh xanh">
+      <p class="nhan_o">Pipeline bậc 2, R²</p>
+      <p class="lon tut"><span data-so="ch7.diem_thi.Pipeline bậc 2.R2 train" data-le="2"></span><i></i><span data-so="ch7.diem_thi.Pipeline bậc 2.R2 test" data-le="2"></span></p>
+      <p>từ <b>tập học</b> sang <b>tập thi</b>, tức là những tin mô hình chưa từng thấy</p>
+    </div>
+    <figure class="khoi k8"><h3>Bất thường: càng phức tạp, điểm thi càng tụt</h3><div class="anh" id="h27" data-alt="R² trên tập học và tập thi"></div></figure>
+    <figure class="khoi k8"><h3>Thêm Ridge: học <span data-so="ch7.so_train"></span> tin, thi <span data-so="ch7.so_test"></span> tin</h3><div class="anh" id="h29" data-alt="R² và MSE trên tập thi"></div></figure>
+    <div class="khoi k4 chinh">
+      <p class="nhan_o">Ridge, R² trên tập thi</p>
+      <p class="lon"><span data-so="ch7.ridge_test" data-le="3"></span></p>
+      <p>cao nhất trong bốn mô hình, chỉ nhỉnh hơn đơn biến một chút</p>
+    </div>
+    <figure class="khoi k6"><h3>Chọn mức phạt α cho Ridge</h3><div class="anh" id="h22" data-alt="R² theo alpha"></div></figure>
+    <figure class="khoi k6"><h3>Ridge trên tập thi: dự đoán và lương thật</h3><div class="anh" id="h28" data-alt="Lương thật so với dự đoán của Ridge"></div></figure>
+  </div>
+</section>
+
+<section class="chuong" id="c8" data-ten="Kết luận">
+  <header class="dau"><p class="so_chuong">Kết luận</p><h2>Lương hợp lý ≈ <span data-so="ch6.b0" data-le="1"></span> + <span data-so="ch6.b1" data-le="1"></span> × số năm kinh nghiệm</h2></header>
+  <div class="bento">
+    <div class="khoi k5 chinh xanh goi_y">
+      <p class="nhan_o">Gợi ý cho hồ sơ của bạn</p>
+      <p class="lon"><span id="goi_y"></span> <small>triệu / tháng</small></p>
+      <p id="ghi_goi_y" aria-live="polite"></p>
+      <form class="ho_so_nguoi" id="form_goi_y" onsubmit="return false">
+        <div class="truong rong"><label for="kn">Kinh nghiệm <output id="kn_chu" for="kn"></output></label><input type="range" id="kn" min="0" max="5" step="1" value="1"></div>
+        <div class="truong rong"><label for="cap_bac">Cấp bậc</label><select id="cap_bac"></select></div>
+        <div class="truong"><label for="nghe">Nhóm nghề</label><select id="nghe"></select></div>
+        <div class="truong"><label for="noi">Địa điểm</label><select id="noi"></select></div>
+      </form>
+    </div>
+    <figure class="khoi k7"><h3>Chấm cam là hồ sơ của bạn so với mặt bằng chung</h3><div class="anh" id="h25" data-alt="Mức lương hợp lý theo số năm kinh nghiệm"></div></figure>
+    <div class="khoi k4"><h3>Hai mô hình được chọn</h3><p>Đơn biến cho công thức dễ nhớ. Ridge α = <span data-so="ch7.alpha"></span> trên <span data-so="ch6.so_cot"></span> cột để gợi ý theo hồ sơ.</p></div>
+    <div class="khoi k4"><h3>Sai khoảng <span data-so="ch7.so_sanh.Ridge 23 cột.MAE" data-le="1"></span> triệu mỗi tin</h3><p>R² trung bình 5 phần là <span data-so="ch7.so_sanh.Ridge 23 cột.R2" data-le="2"></span>. Phần còn lại nằm ngoài dữ liệu: công ty, kỹ năng, thương lượng.</p></div>
+    <div class="khoi k4"><h3>Chỉ đúng với 0 đến 5 năm</h3><p>Dữ liệu cho mô hình đều là tin TopCV. Ngoài phạm vi này, con số không đáng tin.</p></div>
+  </div>
+</section>
+</main>
+</div>
+
+<footer class="chan">Số liệu và hình lấy từ code của đồ án (<code>notebooks/</code>, <code>src/</code>). Ridge, chia train / test và K-Fold là kiến thức bổ sung ngoài giáo trình.</footer>
+
+<script src="du_lieu.js?v=13"></script>
+<script src="hinh/khung.js?v=13"></script>
+<script src="chung.js?v=13"></script>
+<script src="chuong.js?v=13"></script>
+</body>
+</html>

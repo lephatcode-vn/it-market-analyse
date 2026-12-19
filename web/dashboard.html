@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dashboard lương IT</title>
+<meta name="description" content="Lọc 537 tin tuyển dụng IT theo cấp bậc, nhóm nghề, địa điểm, kinh nghiệm và xem mức lương.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=13">
+</head>
+<body class="trang_db">
+<header class="thanh_tren">
+  <a class="ten_du_an" href="index.html">Lương IT hợp lý</a>
+  <nav class="tab" aria-label="Trang">
+    <a href="index.html">Quy trình 7 chương</a>
+    <a href="dashboard.html" aria-current="page">Dashboard</a>
+  </nav>
+</header>
+
+<main class="db">
+  <div class="db_dau">
+    <div>
+      <h1>Dashboard lương IT</h1>
+      <p class="dan">Lọc một nhóm tin để so với toàn bộ. Bấm thẳng vào thanh trên biểu đồ cũng được.</p>
+    </div>
+    <div class="nut" id="chon_tap_db" aria-label="Tập dữ liệu"></div>
+  </div>
+
+  <div class="loc" role="group" aria-label="Bộ lọc">
+    <label>Cấp bậc<select id="l_cap"></select></label>
+    <label>Nhóm nghề<select id="l_nghe"></select></label>
+    <label>Địa điểm<select id="l_noi"></select></label>
+    <label>Kinh nghiệm<select id="l_nam"></select></label>
+    <button type="button" id="xoa_loc">Xóa bộ lọc</button>
+  </div>
+
+  <section class="kpi" aria-label="Chỉ số chính">
+    <div class="chinh xanh"><p class="k_ten">Lương trung vị</p><p class="k_so" id="k_med"></p><p class="k_phu" id="k_med_phu"></p></div>
+    <div><p class="k_ten">Số tin khớp</p><p class="k_so" id="k_n"></p><p class="k_phu" id="k_n_phu"></p></div>
+    <div><p class="k_ten">80% tin nằm trong</p><p class="k_so" id="k_dai"></p><p class="k_phu">triệu / tháng, từ P10 đến P90</p></div>
+    <div><p class="k_ten">Lương trung bình</p><p class="k_so" id="k_tb"></p><p class="k_phu" id="k_tb_phu"></p></div>
+  </section>
+
+  <div class="luoi_db">
+    <section class="o rong"><h2>Phân bố lương</h2><p class="o_phu">Xám: toàn bộ tập đang xem. Xanh: các tin khớp bộ lọc.</p><div id="d_hist" class="bd"></div></section>
+    <section class="o"><h2>Lương theo số năm kinh nghiệm</h2><p class="o_phu">Chấm: trung vị, vạch: từ Q1 đến Q3. Đường đứt: công thức đơn biến của đồ án.</p><div id="d_nam" class="bd"></div></section>
+    <section class="o"><h2>Trung vị theo cấp bậc</h2><p class="o_phu">Số bên phải là số tin. Bấm để lọc.</p><div id="d_cap" class="bd"></div></section>
+    <section class="o"><h2>Trung vị theo nhóm nghề</h2><p class="o_phu">Xếp theo trung vị. Bấm để lọc.</p><div id="d_nghe" class="bd"></div></section>
+    <section class="o">
+      <h2>Trung vị theo địa điểm</h2><p class="o_phu">Bấm để lọc.</p><div id="d_noi" class="bd"></div>
+      <h2 class="o_tiep">Mô hình của đồ án</h2>
+      <p class="o_phu">R² trung bình 5 phần (K-Fold) và sai số trung bình mỗi tin.</p>
+      <div id="d_mh" class="bd"></div>
+    </section>
+    <section class="o rong goi_db">
+      <div class="chinh">
+        <h2>Gợi ý lương cho bộ lọc đang chọn</h2>
+        <p class="o_phu">Dùng Ridge α = 10 như chương 7. Cần chọn đủ cấp bậc, nhóm nghề, địa điểm và số năm.</p>
+        <p class="ket_qua" id="g_so" aria-live="polite"></p>
+        <p class="mo" id="g_ghi"></p>
+        <button type="button" id="g_mau" class="nut_mau">Thử hồ sơ Junior, Backend, Hà Nội, 1 năm</button>
+      </div>
+      <div class="bang_hop"><table id="bang_db"><caption>Bảng số của biểu đồ theo số năm</caption></table></div>
+    </section>
+  </div>
+  <p class="chu_thich">Biểu đồ ở trang này vẽ trực tiếp bằng SVG vì số cách kết hợp bộ lọc quá nhiều để xuất sẵn ảnh matplotlib. Màu, cỡ chữ, lưới giữ giống <code>src/plots.py</code>.</p>
+</main>
+
+<footer class="chan">Số liệu lấy từ <code>data/processed</code> và <code>reports/</code> của đồ án. Dữ liệu trên trang chỉ gồm các cột số và nhóm.</footer>
+
+<script src="du_lieu.js?v=13"></script>
+<script src="hinh/khung.js?v=13"></script>
+<script src="chung.js?v=13"></script>
+<script src="dashboard.js?v=13"></script>
+</body>
+</html>
