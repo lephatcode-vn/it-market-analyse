@@ -27,7 +27,7 @@ def save_csv(df, path):
 
 
 def save_results(chuong, **so_lieu):
-    """Ghi số liệu của một chương vào reports/so_lieu.json để báo cáo và slide lấy lại."""
+    """Ghi số liệu của một chương vào reports/so_lieu.json."""
     path = ROOT / "reports" / "so_lieu.json"
     tat_ca = json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
     tat_ca[chuong] = so_lieu

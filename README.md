@@ -22,18 +22,6 @@ Chạy các notebook theo thứ tự từ 01 đến 07:
 jupyter nbconvert --to notebook --execute --inplace notebooks/*.ipynb
 ```
 
-Tạo lại báo cáo và slide từ số liệu trong `reports/so_lieu.json`:
-
-```powershell
-python reports/tao_bao_cao.py
-python reports/tao_slide.py
-powershell -ExecutionPolicy Bypass -File reports/xuat_pdf.ps1
-```
-
-Bước cuối cần máy Windows có Word và PowerPoint. Hai lệnh đầu ghi đè `bao_cao.docx` và `slide.pptx`, nên phần nào sửa tay trong hai file đó sẽ mất.
-
-Trang gợi ý lương: mở `app/index.html` bằng trình duyệt.
-
 ## Cấu trúc
 
 | Thư mục | Nội dung |
@@ -43,5 +31,4 @@ Trang gợi ý lương: mở `app/index.html` bằng trình duyệt.
 | `data/processed` | `jobs_clean.csv` (3.469 tin), `salary537.csv` (bộ dùng cho mô hình) |
 | `notebooks` | 7 notebook, mỗi notebook một chương |
 | `src` | Hàm đọc, làm sạch, tạo biến và vẽ |
-| `reports` | Báo cáo, slide, hình và số liệu |
-| `app` | Trang gợi ý lương và hệ số mô hình |
+| `reports` | `figures/` (hình các notebook vẽ ra), `so_lieu.json` (số liệu từng chương), `mo_hinh.json` (hệ số Ridge để gợi ý lương) |
